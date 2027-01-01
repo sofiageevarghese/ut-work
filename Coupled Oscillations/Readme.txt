@@ -1,0 +1,1 @@
+The goal of this lab is to study two masses on springs. We are trying to measure the frequencies of the normal modes of the springs. We are trying to compare the results of the theoretical frequencies to the normal frequencies.
