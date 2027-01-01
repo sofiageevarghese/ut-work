@@ -1,8 +1,5 @@
 # Details of projects done during my UT physics undergraduate study.
 
-## Data Analysis Boocamp
-- Introduction to Data Analysis using Python.
-
 ## String Vibration
 - For this lab, we are measuring the frequencies produced by a string that is held tight by a pulley with a weight on it. We will be determining how the frequency changes based on the length of the string and the weight on the pulley. This lab will also familiarize us with the Fourier Transform and data collection and analysis regarding frequency. 
 
