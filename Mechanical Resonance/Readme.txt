@@ -1,0 +1,1 @@
+The goal of this lab is to use a laser to study a cantilever oscillator and find out its frequencies. We intend to compare the results of our measured amplitudes and phase differences between the driver and oscillator. We will experiment with both driven oscillations and free decay oscillations and compare these results. 
