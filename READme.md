@@ -3,10 +3,10 @@
 ## Data Analysis Boocamp
 - Introduction to Data Analysis using Python.
 
-## Vibrations of Strings
+## String Vibration
 - For this lab, we are measuring the frequencies produced by a string that is held tight by a pulley with a weight on it. We will be determining how the frequency changes based on the length of the string and the weight on the pulley. This lab will also familiarize us with the Fourier Transform and data collection and analysis regarding frequency. 
 
-## Speed of Sound in Air and Vibrations of a Solid Bar 
+## Sound and Water Project
 - This lab consists of two parts. In Experiment 1, our goal is to find and calculate the speed of sound in air. To do this, we used an air column to find the resonance. In Experiment 2, our goal was to measure the transverse and longitudinal wave speeds in a vibrating metal bar. To complete this, we built an apparatus to allow us to measure the frequencies of a metal bar after hitting it with a hammer.
 
 ## Mechanical Resonance
